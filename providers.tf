@@ -5,7 +5,7 @@ provider "aws" {
       Managed_by  = "Terraform"
     }
   }
-  region = "us-central-1"
+  region = "eu-central-1"
 }
 
 terraform {
